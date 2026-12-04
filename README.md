@@ -51,7 +51,7 @@ pip install .
 
 ---
 
-Requirements
+## Requirements
 
 Python 3.11+
 
@@ -59,7 +59,7 @@ Linux or Termux environment recommended
 
 ---
 
-CLI Usage
+## CLI Usage
 
 Build APK
 
@@ -105,7 +105,7 @@ If credentials are not provided, APKVolt will securely prompt for them using int
 
 ---
 
-Python Usage
+## Python Usage
 
 
 ```python
@@ -150,7 +150,7 @@ apkforge.APK.signer(
 
 ---
 
-Architecture
+## Architecture
 
 APKVolt build pipeline:
 
@@ -179,7 +179,7 @@ APKVolt build pipeline:
 
 ---
 
-Limitations
+## Limitations
 
 Strong dependency on Python 3.11 runtime environment for compile
 
@@ -191,7 +191,7 @@ Requires careful version management of runtime APK base
 
 ---
 
-Security
+## Security
 
 No password exposure via CLI arguments
 
@@ -203,21 +203,27 @@ Recommended use of environment variables in automated environments
 
 ---
 
-Project Goal
+## Project Goal
 
 APKVolt aims to simplify Android application packaging for Python developers by providing a template-based build system for generating installable APKs without requiring a full native Android build toolchain.
 
 
 ---
 
-License
+## See also
+
+Built with APKVolt: [iSnake App](https://github.com/euluann/isnake)
+
+---
+
+## License
 
 MIT License. See LICENSE file for details.
 
 
 ---
 
-Credits
+## Credits
 
 See CREDITS.md for third-party assets and contributions.
 
